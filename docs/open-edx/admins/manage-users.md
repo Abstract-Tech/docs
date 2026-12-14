@@ -1,3 +1,9 @@
+---
+title: How to Manage Users on the Open edX® platform
+sidebar_label: Manage users
+sidebar_position: 1
+---
+
 # How to Manage Users on the Open edX® platform
 
 This guide is for platform administrators. It explains how to create user accounts, give users the right roles, deactivate accounts and bring in many users at once.

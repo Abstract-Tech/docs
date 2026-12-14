@@ -1,3 +1,9 @@
+---
+title: How to Use Reports and Analytics on the Open edX® platform
+sidebar_label: Reports and analytics
+sidebar_position: 3
+---
+
 # How to Use Reports and Analytics on the Open edX® platform
 
 This guide is for platform administrators and course teams. It describes the dashboards available on the Open edX® platform and how to export their data.

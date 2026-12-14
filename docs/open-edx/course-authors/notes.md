@@ -1,6 +1,7 @@
 ---
 title: Notes
 sidebar_label: Notes
+sidebar_position: 7
 description: Highlight text and take personal notes in your Open edX® course, and learn how to turn notes on as a course author.
 ---
 

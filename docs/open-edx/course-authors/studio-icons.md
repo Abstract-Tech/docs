@@ -1,6 +1,6 @@
 ---
 title: Overview of Icons in Open edX Studio
-sidebar_position: 9
+sidebar_position: 12
 ---
 
 Use this quick reference when building a course in Open edX Studio. The icons identify the main levels of the course structure and the components that can be added to a unit.

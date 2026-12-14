@@ -1,6 +1,6 @@
 ---
 title: How to Publish a Course in Open edX Studio
-sidebar_position: 8
+sidebar_position: 11
 ---
 Once you have built your curriculum, added content units, and configured your grading policy, it is time to make your course live for learners. Follow this guide to publish your course and open enrollment in Open edX Studio.
 

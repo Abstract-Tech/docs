@@ -1,6 +1,7 @@
 ---
 title: LimeSurvey
 sidebar_label: LimeSurvey
+sidebar_position: 8
 description: Create surveys in LimeSurvey, add them to your Open edX® course and analyze the results.
 ---
 

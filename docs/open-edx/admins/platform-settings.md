@@ -1,3 +1,9 @@
+---
+title: How to Manage Platform Settings on the Open edX® platform
+sidebar_label: Platform settings
+sidebar_position: 5
+---
+
 # How to Manage Platform Settings on the Open edX® platform
 
 This guide is for platform administrators. It explains which settings you can change yourself for branding, languages and integrations, and which ones Abstract-Technology sets up for you.

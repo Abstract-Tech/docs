@@ -1,6 +1,7 @@
 ---
 title: Superset dashboards
 sidebar_label: Superset dashboards
+sidebar_position: 4
 description: Get to know your learners better with the Superset dashboards on your Open edX® platform. A friendly guide from the Abstract-Technology team.
 ---
 

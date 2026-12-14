@@ -1,6 +1,7 @@
 ---
 title: Password reset and login problems
 sidebar_label: Password and login problems
+sidebar_position: 3
 description: Reset your password and solve common login problems on your Open edX® platform, for learners and course authors.
 ---
 

@@ -1,8 +1,9 @@
 ---
 title: Administrators
+sidebar_position: 7
 ---
 
-Manage users, enrolments and platform settings.
+Manage users, enrollments, reports, dashboards and platform settings.
 
 - [Manage users](manage-users.md)
 - [Manage enrollments](manage-enrollments.md)
