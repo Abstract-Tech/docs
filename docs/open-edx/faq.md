@@ -41,7 +41,7 @@ We know how annoying this is, especially when you've finally found time to learn
 - **Are your details correct?** You can sign in with your email address or your username. Passwords are case-sensitive.
 - **Is it your browser?** Try a private window or another browser.
 
-Still no luck? [Write to us](/open-edx/contact-support), and we'll sort it out together. You can also try our guide to [password and login problems](/open-edx/learners/sign-in-and-profile).
+Still no luck? [Write to us](/open-edx/contact-support), and we'll sort it out together. You can also try our guide to [password and login problems](/open-edx/password-and-login).
 
 ### I didn't receive my activation email. What can I do?
 
