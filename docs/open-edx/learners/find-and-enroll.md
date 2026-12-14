@@ -52,4 +52,4 @@ Once you are logged into your Open edX account, you can explore available course
 
    ![Course home with the Start course button](images/find-and-enroll/07-start-course.png)
 
-*Need help? If you experience any issues during registration or login, please reach out to support@abstract-technology.de.*
+*Need help? If you experience any issues during registration or login, please reach out to [support@abstract-technology.de](mailto:support@abstract-technology.de).*

@@ -64,4 +64,4 @@ Welcome to your digital learning environment! Follow these simple steps to creat
    ![Course card on the dashboard with the View Course button](images/sign-in-and-profile/04-dashboard-view-course.png)
 
 ---
-*Need help? If you experience any issues during registration or login, please reach out to support@abstract-technology.de.*
+*Need help? If you experience any issues during registration or login, please reach out to [support@abstract-technology.de](mailto:support@abstract-technology.de).*

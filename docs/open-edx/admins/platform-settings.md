@@ -113,7 +113,7 @@ These integrations are configured at platform level. Contact Abstract-Technology
 
 ---
 
-*Need help? If a change in the administration panel doesn't show up, wait a few minutes and reload the page. Some settings are cached. If it still doesn't appear, contact the Abstract-Technology support team.*
+*Need help? If a change in the administration panel doesn't show up, wait a few minutes and reload the page. Some settings are cached. If it still doesn't appear, contact [support@abstract-technology.de](mailto:support@abstract-technology.de).*
 
 ---
 

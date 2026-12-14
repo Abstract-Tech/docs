@@ -99,5 +99,5 @@ If you want to enable or disable any of these milestone features for a *single s
 4. **Save:**  
    Click **Save**.
 
-*Need help? If you experience any issues during registration or login, please reach out to support@abstract-technology.de.*
+*Need help? If you experience any issues during registration or login, please reach out to [support@abstract-technology.de](mailto:support@abstract-technology.de).*
 

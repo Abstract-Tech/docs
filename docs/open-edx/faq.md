@@ -41,11 +41,11 @@ We know how annoying this is, especially when you've finally found time to learn
 - **Are your details correct?** You can sign in with your email address or your username. Passwords are case-sensitive.
 - **Is it your browser?** Try a private window or another browser.
 
-Still no luck? [Write to us](/open-edx/contact-support), and we'll sort it out together. You can also try our guide to [password and login problems](/open-edx/password-and-login).
+Still no luck? [Write to us](mailto:support@abstract-technology.de), and we'll sort it out together. You can also try our guide to [password and login problems](/open-edx/password-and-login).
 
 ### I didn't receive my activation email. What can I do?
 
-Check your spam or junk folder. If the email isn't there, [contact support](/open-edx/contact-support) with the email address you registered with.
+Check your spam or junk folder. If the email isn't there, [contact support](mailto:support@abstract-technology.de) with the email address you registered with.
 
 ### How do I change my name, email address or language?
 
@@ -100,7 +100,7 @@ Read the full guide: [Certificates](/open-edx/learners/certificates)
 
 ### The name on my certificate is wrong. Can I change it?
 
-Yes. It's your achievement, so your name should be right! Certificates use the full name in your account. Correct it under **Account** first. If your existing certificate doesn't update, [contact support](/open-edx/contact-support).
+Yes. It's your achievement, so your name should be right! Certificates use the full name in your account. Correct it under **Account** first. If your existing certificate doesn't update, [contact support](mailto:support@abstract-technology.de).
 
 ## Course authors
 
@@ -192,7 +192,7 @@ There are three ways:
 
 - **Enroll by email:** Add a list of email addresses to a course with **Auto Enroll** selected. People without an account are enrolled as soon as they register.
 - **Upload a CSV file:** This creates the accounts for you. It is only available if enabled on your platform.
-- **Ask us:** For large imports or single sign-on, [contact support](/open-edx/contact-support).
+- **Ask us:** For large imports or single sign-on, [contact support](mailto:support@abstract-technology.de).
 
 Read the full guide: [Manage users](/open-edx/admins/manage-users)
 
@@ -213,7 +213,7 @@ Read the full guide: [Manage users](/open-edx/admins/manage-users)
 ### How do I deactivate or delete a user?
 
 - **Deactivate:** Clear the **Active** checkbox in the user's account in the admin panel. The user can no longer sign in, but their data is kept.
-- **Delete permanently:** [Contact support](/open-edx/contact-support). Abstract-Technology handles the permanent removal of personal data.
+- **Delete permanently:** [Contact support](mailto:support@abstract-technology.de). Abstract-Technology handles the permanent removal of personal data.
 
 ### How do I download grades and learner data?
 
@@ -231,6 +231,6 @@ Read the full guide: [Platform settings](/open-edx/admins/platform-settings)
 
 ## Still need help?
 
-Then let's talk. [Write to us](/open-edx/contact-support) and include the web address of your platform, a screenshot of the problem and the steps that led to it. And if you can't describe it perfectly, write anyway. We'll figure it out together.
+Then let's talk. [Write to us](mailto:support@abstract-technology.de) and include the web address of your platform, a screenshot of the problem and the steps that led to it. And if you can't describe it perfectly, write anyway. We'll figure it out together.
 
 *Your Abstract-Technology team*

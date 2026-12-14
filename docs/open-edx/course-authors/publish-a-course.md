@@ -48,4 +48,4 @@ Before publishing your course publicly, ensure you have completed the following 
 
      ![View live button in the Studio course outline](images/publish-course/02-view-live-button.png)
 
-*Need help? If you experience any issues during registration or login, please reach out to support@abstract-technology.de.*
+*Need help? If you experience any issues during registration or login, please reach out to [support@abstract-technology.de](mailto:support@abstract-technology.de).*

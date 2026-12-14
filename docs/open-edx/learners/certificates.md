@@ -49,4 +49,4 @@ Once you have successfully completed all course requirements, Open edX automatic
    ![Completed course on the dashboard with the final grade and View Certificate button](images/certificates/04-view-certificate-dashboard.png)
    * You can save the PDF to your device, print it, or share the unique certificate URL directly on professional networks like LinkedIn.
 
-*Need help? If you experience any issues during registration or login, please reach out to support@abstract-technology.de.*
+*Need help? If you experience any issues during registration or login, please reach out to [support@abstract-technology.de](mailto:support@abstract-technology.de).*

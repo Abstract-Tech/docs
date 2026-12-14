@@ -83,5 +83,5 @@ Now, configure the subsequent subsection so that it remains locked until the pre
 
    ![Prerequisite label shown under the subsection in the course outline](images/subsection-prerequisites/08-outline-prerequisite-shown.png)
 
-*Need help? If you experience any issues during registration or login, please reach out to support@abstract-technology.de.*
+*Need help? If you experience any issues during registration or login, please reach out to [support@abstract-technology.de](mailto:support@abstract-technology.de).*
 

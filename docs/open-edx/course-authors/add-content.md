@@ -72,4 +72,4 @@ Open edX uses a strict hierarchical structure:
 
      ![Publish option in a section's menu in the course outline](images/add-content/07-publish-from-outline.png)
 
-*Need help? If you experience any issues during registration or login, please reach out to support@abstract-technology.de.*
+*Need help? If you experience any issues during registration or login, please reach out to [support@abstract-technology.de](mailto:support@abstract-technology.de).*

@@ -110,7 +110,7 @@ Platform staff and superusers can see personal data from all courses. Superusers
 
 ## Roles in the Roles and Permissions console
 
-The Roles and Permissions console offers more detailed roles for Studio. It is not enabled by default. If you don't see **Roles and permissions** on your Studio home page, skip this section or [contact support](/open-edx/contact-support) to ask about it.
+The Roles and Permissions console offers more detailed roles for Studio. It is not enabled by default. If you don't see **Roles and permissions** on your Studio home page, skip this section or [contact support](mailto:support@abstract-technology.de) to ask about it.
 
 ### Course roles in the console
 
@@ -179,6 +179,6 @@ They also need a discussion role, such as **Discussion Moderator**.
 
 ## Still not sure?
 
-[Write to us](/open-edx/contact-support) and tell us what the person would like to do. No technical terms needed. We'll suggest the right role.
+[Write to us](mailto:support@abstract-technology.de) and tell us what the person would like to do. No technical terms needed. We'll suggest the right role.
 
 *Your Abstract-Technology team*

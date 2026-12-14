@@ -11,7 +11,7 @@ description: Create surveys in LimeSurvey, add them to your Open edX® course an
 LimeSurvey is an open-source survey tool that works inside your Open edX® courses. Use it to hear what your learners liked, where they struggled and what they'd wish for. Asking shows that you care. Acting on the answers shows that you mean it.
 
 :::note
-LimeSurvey is optional and may not be available on your platform at the moment. [Contact support](/open-edx/contact-support) to check.
+LimeSurvey is optional and may not be available on your platform at the moment. [Contact support](mailto:support@abstract-technology.de) to check.
 :::
 
 ## Do I need LimeSurvey?
@@ -156,12 +156,12 @@ If your survey offers it, select **Resume later** and choose a name and password
 
 | Problem | What to check |
 |---|---|
-| **LimeSurvey** is missing under **Advanced** | Is `"limesurvey"` in the Advanced Module List? If so, the plugin may not be installed. Contact support. |
+| **LimeSurvey** is missing under **Advanced** | Is `"limesurvey"` in the Advanced Module List? If so, the plugin may not be installed. [Contact support](mailto:support@abstract-technology.de). |
 | *"The survey is only visible from the LMS"* | This is normal in Studio. Open the unit in the LMS. |
 | *"No survey participants table"* | The component is in closed-access mode, but the survey has no participants list. Create the list or switch to open-access mode. |
 | Learners can't open a closed-access survey | Is the extra attribute (`attribute_1`) set up? |
 | The survey is not available | Is the survey activated, and is today between its start and end dates? Is the survey ID correct? |
-| The area is empty, or the page refuses to connect | Contact support. |
+| The area is empty, or the page refuses to connect | [Contact support](mailto:support@abstract-technology.de). |
 
 ## Common questions
 
@@ -175,6 +175,6 @@ Yes, but all answers are collected together. Copy the survey in LimeSurvey if yo
 
 ## We're all ears, too
 
-Is something unclear or missing here? [Tell us](/open-edx/contact-support). We take feedback as seriously as you do.
+Is something unclear or missing here? [Tell us](mailto:support@abstract-technology.de). We take feedback as seriously as you do.
 
 *Your Abstract-Technology team*

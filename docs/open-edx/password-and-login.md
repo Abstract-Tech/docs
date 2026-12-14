@@ -57,7 +57,7 @@ Choose a long password that you don't use anywhere else. Nobody can remember doz
 3. Request the email once more. Several requests in a row may be blocked for a while.
 4. If you use a work or school address, ask your IT support whether the email was blocked.
 
-Still nothing? [Contact support](#contact-support).
+Still nothing? [Contact support](mailto:support@abstract-technology.de).
 
 ### The reset link doesn't work
 
@@ -65,7 +65,7 @@ Reset links expire and can only be used once. Request a new email and use the li
 
 ### I received a reset email I didn't request
 
-No need to panic, but don't select the link. Your password stays the same unless someone uses it. Often, somebody has simply mistyped their own email address. If you keep getting these emails, [contact support](#contact-support).
+No need to panic, but don't select the link. Your password stays the same unless someone uses it. Often, somebody has simply mistyped their own email address. If you keep getting these emails, [contact support](mailto:support@abstract-technology.de).
 
 ## Solve login problems
 
@@ -85,7 +85,7 @@ Too many tries? Your account may lock itself for a short time, to protect you fr
 
 ### My account is not activated
 
-Open the activation email you received after registering and select the link in it. Check your spam folder if you can't find it. If the link no longer works, [contact support](#contact-support).
+Open the activation email you received after registering and select the link in it. Check your spam folder if you can't find it. If the link no longer works, [contact support](mailto:support@abstract-technology.de).
 
 ### The login page doesn't work properly
 
@@ -134,7 +134,7 @@ You can't see or change learners' passwords. Send them the link to this guide, p
 
 ## Contact support
 
-Nothing helped? That's not your fault. [Write to us](/open-edx/contact-support) and we'll take it from here. These details help us help you faster:
+Nothing helped? That's not your fault. [Write to us](mailto:support@abstract-technology.de) and we'll take it from here. These details help us help you faster:
 
 - the web address of your platform
 - your username or the email address of your account

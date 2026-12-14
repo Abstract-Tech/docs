@@ -75,5 +75,5 @@ To allow learners to automatically generate and download their certificates once
 2. **Via Django Admin (Alternative):**  
    Log into `/admin`, locate **Certificates > Certificate generation course settings**, add your course entry, and check the box to enable self-generation.
 
-*Need help? If you experience any issues during registration or login, please reach out to support@abstract-technology.de.*
+*Need help? If you experience any issues during registration or login, please reach out to [support@abstract-technology.de](mailto:support@abstract-technology.de).*
 
