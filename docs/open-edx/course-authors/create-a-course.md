@@ -42,4 +42,4 @@ Open edX Studio is the authoring environment where educators and course teams bu
 
      ![Course outline in Studio](images/create-course/03-course-outline.png)
 
-*Need help? If you experience any issues during registration or login, please reach out to support@abstract-technology.de.*
+*Need help? If you experience any issues during registration or login, please reach out to [support@abstract-technology.de](mailto:support@abstract-technology.de).*

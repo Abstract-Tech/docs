@@ -71,5 +71,5 @@ Content groups allow you to deliver different versions of specific course compon
 
      ![Message under the component title listing the groups that have access](images/cohorts-and-content-groups/05-access-restriction-indicator.png)
 
-*Need help? If you experience any issues during registration or login, please reach out to support@abstract-technology.de.*
+*Need help? If you experience any issues during registration or login, please reach out to [support@abstract-technology.de](mailto:support@abstract-technology.de).*
 

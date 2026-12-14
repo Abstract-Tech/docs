@@ -77,6 +77,6 @@ The boxes on this page can't be ticked. Use the PDF to keep track of your progre
 
 Take a moment to be proud of what you've made. Then go and celebrate, you've earned it.
 
-Something isn't working? [Write to us](/open-edx/contact-support). We'd like your launch to be a happy one.
+Something isn't working? [Write to us](mailto:support@abstract-technology.de). We'd like your launch to be a happy one.
 
 *Your Abstract-Technology team*

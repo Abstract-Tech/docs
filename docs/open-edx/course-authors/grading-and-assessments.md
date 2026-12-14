@@ -88,4 +88,4 @@ Once your grading categories are set up, you can tag individual problem componen
 
    ![Edit Grades dialog in the gradebook](images/grading-and-assessments/08-gradebook-edit-grades.png)
 
-*Need help? If you experience any issues during registration or login, please reach out to support@abstract-technology.de.*
+*Need help? If you experience any issues during registration or login, please reach out to [support@abstract-technology.de](mailto:support@abstract-technology.de).*

@@ -113,7 +113,7 @@ This is where you look after your learners. Open the course in the LMS and selec
 
 ## Lost? It happens
 
-Have a look at the [FAQ](/open-edx/faq), or [write to us](/open-edx/contact-support). We're happy to point you in the right direction.
+Have a look at the [FAQ](/open-edx/faq), or [write to us](mailto:support@abstract-technology.de). We're happy to point you in the right direction.
 
 Enjoy exploring!
 

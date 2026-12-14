@@ -75,7 +75,7 @@ To read without highlights, select the pencil icon in the lower-right corner of 
 
    *Source: [Open edX documentation](https://github.com/openedx/docs.openedx.org/blob/main/source/_images/educator_how_tos/enable_notes.png), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), resized*
 
-**No Notes card?** The plugin isn't installed on your platform. Ask your administrator or [contact support](/open-edx/contact-support).
+**No Notes card?** The plugin isn't installed on your platform. Ask your administrator or [contact support](mailto:support@abstract-technology.de).
 
 :::warning
 Please don't turn off notes while your course is running. Learners would lose access to everything they have written.
@@ -105,7 +105,7 @@ There is no download button. Copy your notes from the **Notes** tab before the c
 
 ## Happy scribbling!
 
-Questions? [Write to us](/open-edx/contact-support). We're happy to help.
+Questions? [Write to us](mailto:support@abstract-technology.de). We're happy to help.
 
 *Your Abstract-Technology team*
 

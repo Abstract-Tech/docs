@@ -43,4 +43,4 @@ Monitoring your learning journey is key to staying on track. Open edX provides b
 
    ![Certificate status message on the Progress page](images/track-progress/06-certificate-status.png)
 
-*Need help? If you experience any issues during registration or login, please reach out to support@abstract-technology.de.*
+*Need help? If you experience any issues during registration or login, please reach out to [support@abstract-technology.de](mailto:support@abstract-technology.de).*

@@ -136,7 +136,7 @@ For large imports, or to connect your organization's login (single sign-on), con
 
 ---
 
-*Need help? If a user can't sign in or doesn't appear in a search, check that the account is **Active** and that you are searching by the correct username or email address. For anything else, contact the Abstract-Technology support team.*
+*Need help? If a user can't sign in or doesn't appear in a search, check that the account is **Active** and that you are searching by the correct username or email address. For anything else, contact [support@abstract-technology.de](mailto:support@abstract-technology.de).*
 
 ---
 

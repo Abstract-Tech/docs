@@ -11,4 +11,4 @@ Guides for your Open edX platform. Pick the section that matches your role, or u
 - [Course authors](course-authors/index.md)
 - [Administrators](admins/index.md)
 - [FAQ](faq.md)
-- [Contact support](contact-support.md)
+- [Contact support](mailto:support@abstract-technology.de)
