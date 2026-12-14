@@ -1,6 +1,6 @@
 ---
 title: How to Enable and Manage Learner Engagement and Milestones in Open edX
-sidebar_position: 7
+sidebar_position: 9
 ---
 Keeping learners motivated and engaged throughout self-paced online courses is essential for high completion rates. Open edX includes built-in engagement tools—such as section completion pop-ups, course exit celebrations, weekly learning goals with automated email reminders, and streak celebrations. 
 

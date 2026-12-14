@@ -1,6 +1,7 @@
 ---
 title: Pre-launch checklist for course authors
 sidebar_label: Pre-launch checklist
+sidebar_position: 10
 description: Check your Open edX® course before learners see it, with a checklist to download and print.
 ---
 

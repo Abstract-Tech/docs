@@ -1,7 +1,7 @@
 ---
 title: Frequently asked questions
 sidebar_label: FAQ
-sidebar_position: 6
+sidebar_position: 8
 description: Quick answers for learners, course authors and administrators using the Open edX® platform.
 ---
 

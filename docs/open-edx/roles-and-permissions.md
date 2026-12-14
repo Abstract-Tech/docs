@@ -1,6 +1,7 @@
 ---
 title: Roles and permissions matrix
 sidebar_label: Roles and permissions
+sidebar_position: 4
 description: See who can do what on your Open edX® platform, and choose the right role for learners, authors, support staff and administrators.
 ---
 

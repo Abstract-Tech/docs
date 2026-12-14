@@ -1,3 +1,9 @@
+---
+title: How to Manage Enrollments on the Open edX® platform
+sidebar_label: Manage enrollments
+sidebar_position: 2
+---
+
 # How to Manage Enrollments on the Open edX® platform
 
 This guide is for platform administrators and course teams. It explains how to enroll and unenroll learners, organize them in cohorts and download enrollment reports.
