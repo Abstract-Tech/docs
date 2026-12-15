@@ -11,6 +11,9 @@ const config = {
 
   url: 'https://docs.abstract-technology.de',
   baseUrl: '/',
+  // GitHub Pages serves every page as <path>/index.html and 301-redirects <path> to <path>/.
+  // With true, the sitemap, canonical links and internal links already use the final URL.
+  trailingSlash: true,
 
   organizationName: 'Abstract-Tech',
   projectName: 'docs',
