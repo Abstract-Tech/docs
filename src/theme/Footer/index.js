@@ -14,6 +14,7 @@ const columns = [
       {label: 'Course authors', to: '/open-edx/course-authors'},
       {label: 'Administrators', to: '/open-edx/admins'},
       {label: 'FAQ', to: '/open-edx/faq'},
+      {label: 'API', to: '/api'},
     ],
   },
   {
@@ -38,6 +39,7 @@ const columns = [
 ];
 
 const social = [
+  {label: 'GitHub', href: 'https://github.com/Abstract-Tech/'},
   {label: 'LinkedIn', href: 'https://www.linkedin.com/company/abstract-technology-gmbh/'},
   {label: 'YouTube', href: 'https://www.youtube.com/@Abstract-Technology'},
   {label: 'Mastodon', href: 'https://mastodon.social/@abstract_technology'},
