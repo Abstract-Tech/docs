@@ -14,7 +14,6 @@ const columns = [
       {label: 'Course authors', to: '/open-edx/course-authors'},
       {label: 'Administrators', to: '/open-edx/admins'},
       {label: 'FAQ', to: '/open-edx/faq'},
-      {label: 'API', to: '/api'},
     ],
   },
   {

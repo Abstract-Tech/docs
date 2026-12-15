@@ -12,11 +12,9 @@
 - [Administrators](https://docs.abstract-technology.de/open-edx/admins/): enrollments, users, settings, reports and analytics
 - [FAQ](https://docs.abstract-technology.de/open-edx/faq/)
 
-## API and developer resources
+## More
 
-- [Abstract Technology API](https://docs.abstract-technology.de/api/): public read-only API of the website
-- [OpenAPI specification](https://abstract-technology.de/openapi.json)
-- [Website llms.txt](https://abstract-technology.de/llms.txt)
+- [Company website](https://abstract-technology.de/)
 - [GitHub](https://github.com/Abstract-Tech/)
 
 ## Full page list

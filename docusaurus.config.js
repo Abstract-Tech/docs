@@ -75,7 +75,6 @@ const config = {
             position: 'left',
             items: [{label: 'Open edX', to: '/open-edx/overview'}],
           },
-          {to: '/api', label: 'API', position: 'left'},
           {
             href: 'https://github.com/Abstract-Tech/',
             label: 'GitHub',
