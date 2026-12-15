@@ -1,0 +1,24 @@
+# Abstract Technology Docs
+
+> Public documentation for Abstract Technology services (Open edX hosting, support and tools), published at https://docs.abstract-technology.de. Company website: https://abstract-technology.de
+
+## Open edX
+
+- [Overview](https://docs.abstract-technology.de/open-edx/overview/): guides for your Open edX platform, by role
+- [Getting started](https://docs.abstract-technology.de/open-edx/getting-started/)
+- [Roles and permissions](https://docs.abstract-technology.de/open-edx/roles-and-permissions/)
+- [Learners](https://docs.abstract-technology.de/open-edx/learners/): sign in, find and enroll, track progress, certificates
+- [Course authors](https://docs.abstract-technology.de/open-edx/course-authors/): create, grade, certify and publish courses
+- [Administrators](https://docs.abstract-technology.de/open-edx/admins/): enrollments, users, settings, reports and analytics
+- [FAQ](https://docs.abstract-technology.de/open-edx/faq/)
+
+## API and developer resources
+
+- [Abstract Technology API](https://docs.abstract-technology.de/api/): public read-only API of the website
+- [OpenAPI specification](https://abstract-technology.de/openapi.json)
+- [Website llms.txt](https://abstract-technology.de/llms.txt)
+- [GitHub](https://github.com/Abstract-Tech/)
+
+## Full page list
+
+- [Sitemap](https://docs.abstract-technology.de/sitemap.xml)
